@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>San Francisco New Year's Trip · Dec 31 – Jan 2</title>
+<meta name="description" content="Trip plan for a New Year's Eve getaway to San Francisco: itinerary, BART directions from Livermore, weather, restaurants, museums, and things to do.">
+<meta name="theme-color" content="#0b1730">
+<style>
+:root {
+  --bg: #f7f4ee;
+  --surface: #ffffff;
+  --surface-2: #f0ece3;
+  --ink: #16213a;
+  --muted: #566078;
+  --line: #e2dccd;
+  --navy: #0b1730;
+  --gold: #e9b949;
+  --accent: #b8321f;           /* Golden Gate orange, darkened for text contrast */
+  --accent-soft: #fbe9e4;
+  --teal: #11677a;
+  --teal-soft: #dff1f4;
+  --gold-soft: #fff1cc;
+  --gold-ink: #5e4200;
+  --blue-soft: #e3eafc;
+  --blue-ink: #24408f;
+  --warn-bg: #fff4d6;
+  --warn-line: #e9c25a;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(11,23,48,.06), 0 8px 24px rgba(11,23,48,.08);
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a1224;
+    --surface: #121d3a;
+    --surface-2: #19274a;
+    --ink: #edf0f8;
+    --muted: #a9b3cb;
+    --line: #26365e;
+    --accent: #ff8d73;
+    --accent-soft: #3a1f26;
+    --teal: #6fd0e3;
+    --teal-soft: #12353f;
+    --gold-soft: #3b3115;
+    --gold-ink: #f5d78b;
+    --blue-soft: #1e2d5c;
+    --blue-ink: #b5c7ff;
+    --warn-bg: #3a3014;
+    --warn-line: #7d6521;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.55 var(--font); -webkit-text-size-adjust: 100%;
+}
+a { color: var(--teal); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
+h1, h2, h3, h4 { line-height: 1.2; margin: 0; }
+p { margin: 0 0 .6em; }
+ul, ol { margin: 0; padding-left: 1.2em; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--gold); color: #111; padding: 8px 12px; border-radius: 8px; z-index: 100; }
+.skip:focus { left: 8px; }
+.wrap { width: min(1120px, 100% - 32px); margin-inline: auto; }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(180deg, #050b1f 0%, #0f1f4d 42%, #5b2a6b 74%, #e0693f 100%);
+  padding: 56px 0 0;
+}
+.hero-sky { position: absolute; inset: 0; pointer-events: none; }
+.star { position: absolute; width: 2px; height: 2px; background: #fff; border-radius: 50%; opacity: .7; }
+.burst { position: absolute; width: 0; height: 0; }
+.burst i {
+  position: absolute; left: -2px; top: -2px; width: 4px; height: 4px; border-radius: 50%;
+  background: var(--c); box-shadow: 0 0 6px var(--c); opacity: 0;
+  animation: burst 4.2s ease-out infinite; animation-delay: var(--d);
+}
+@keyframes burst {
+  0%   { opacity: 0; transform: rotate(var(--a)) translateX(0) scale(1.2); }
+  6%   { opacity: 1; }
+  65%  { opacity: .85; }
+  100% { opacity: 0; transform: rotate(var(--a)) translateX(var(--r)) scale(.3); }
+}
+@media (prefers-reduced-motion: reduce) { .burst { display: none; } html { scroll-behavior: auto; } }
+.hero-inner { position: relative; z-index: 1; padding-bottom: 120px; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
+.hero h1 { font-size: clamp(2rem, 6vw, 3.6rem); letter-spacing: -.02em; max-width: 16ch; text-wrap: balance; }
+.hero p.lede { font-size: clamp(1rem, 2.4vw, 1.2rem); max-width: 56ch; color: #dfe6fb; margin-top: 14px; }
+.bridge { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 150px; display: block; }
+
+/* ---------- Nav ---------- */
+.nav { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.nav ul { list-style: none; display: flex; gap: 4px; padding: 8px 0; margin: 0; overflow-x: auto; scrollbar-width: none; }
+.nav ul::-webkit-scrollbar { display: none; }
+.nav a { display: block; white-space: nowrap; padding: 8px 14px; border-radius: 999px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: .92rem; }
+.nav a:hover { background: var(--surface-2); }
+.nav a.active { background: var(--navy); color: #fff; }
+@media (prefers-color-scheme: dark) { .nav a.active { background: var(--gold); color: #1a1300; } }
+
+/* ---------- Sections ---------- */
+section { padding: 48px 0 8px; }
+.sec-head { margin-bottom: 20px; }
+.sec-head h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); letter-spacing: -.01em; }
+.sec-head p { color: var(--muted); max-width: 70ch; margin-top: 6px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; }
+.card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.card h4 { font-size: 1rem; }
+.card p:last-child { margin-bottom: 0; }
+.grid { display: grid; gap: 16px; }
+.cols-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.cols-3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.muted { color: var(--muted); }
+.small { font-size: .88rem; }
+.stack > * + * { margin-top: 16px; }
+
+.tag { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 2px 9px; border-radius: 999px; margin-right: 4px; }
+.tag.lock { background: var(--gold-soft); color: var(--gold-ink); }
+.tag.transit { background: var(--teal-soft); color: var(--teal); }
+.tag.idea { background: var(--blue-soft); color: var(--blue-ink); }
+.tag.free { background: #dff5e6; color: #146336; }
+.tag.warn { background: var(--accent-soft); color: var(--accent); }
+.tag.rsv { background: var(--teal-soft); color: var(--teal); }
+.tag.walk { background: var(--accent-soft); color: var(--accent); }
+@media (prefers-color-scheme: dark) { .tag.free { background: #12342a; color: #7ee2a8; } }
+
+.btn { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .88rem; font-weight: 600; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); text-decoration: none; cursor: pointer; }
+.btn:hover { border-color: var(--teal); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+
+.callout { border: 1px solid var(--warn-line); background: var(--warn-bg); border-radius: var(--radius); padding: 14px 18px; }
+.callout strong:first-child { display: inline-block; margin-right: 4px; }
+.callout.info { border-color: var(--teal); background: var(--teal-soft); }
+.callout.rain { border-color: var(--blue-ink); background: var(--blue-soft); }
+
+/* ---------- Overview ---------- */
+.status { display: grid; gap: 4px; background: var(--navy); color: #fff; border: 0; }
+.status .kicker { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.status .main { font-size: clamp(1.2rem, 3.4vw, 1.7rem); font-weight: 700; }
+.status .sub { color: #cdd6f3; font-size: .95rem; }
+.status .fw { margin-top: 6px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.15); font-size: .95rem; color: #fff; }
+.fact dt { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+.fact dd { margin: 2px 0 0; font-weight: 600; }
+.locked-card { border-left: 6px solid var(--gold); }
+.locked-card .big { font-size: 1.5rem; font-weight: 800; letter-spacing: -.01em; }
+.locked-card .when { color: var(--accent); font-weight: 700; }
+
+/* ---------- Itinerary ---------- */
+.day { margin-top: 22px; }
+.day-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 10px; }
+.day-head h3 { font-size: 1.35rem; }
+.day-head .theme { color: var(--muted); }
+.timeline { list-style: none; padding: 0; margin: 0; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 87px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+.tl-item { display: grid; grid-template-columns: 76px 1fr; gap: 24px; padding: 10px 0; position: relative; }
+.tl-time { text-align: right; font-weight: 700; font-size: .88rem; color: var(--muted); padding-top: 14px; }
+.tl-body { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; position: relative; }
+.tl-body::before { content: ""; position: absolute; left: -18px; top: 18px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--line); }
+.tl-item.locked .tl-body { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold) inset; }
+.tl-item.locked .tl-body::before { border-color: var(--gold); background: var(--gold); }
+.tl-item.is-next .tl-body { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
+.tl-item.is-next .tl-body::before { border-color: var(--teal); background: var(--teal); }
+.tl-item.is-now .tl-body::before { border-color: var(--accent); background: var(--accent); }
+.tl-body h4 { margin-bottom: 4px; }
+.tl-body p { margin-bottom: 6px; font-size: .95rem; }
+.tl-body ul { font-size: .93rem; margin: 4px 0 6px; }
+.tl-body .links { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .88rem; font-weight: 600; margin-top: 4px; }
+@media (max-width: 560px) {
+  .timeline::before { left: 7px; }
+  .tl-item { grid-template-columns: 1fr; gap: 4px; padding-left: 28px; }
+  .tl-time { text-align: left; padding-top: 0; }
+  .tl-body::before { left: -26px; top: 14px; }
+  .tl-item .tl-time { position: static; }
+}
+
+/* ---------- Getting there ---------- */
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.steps li::before { content: counter(step); width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-weight: 800; }
+@media (prefers-color-scheme: dark) { .steps li::before { background: var(--gold); color: #1a1300; } }
+.steps h4 { margin-bottom: 2px; }
+.steps p { margin: 0; font-size: .95rem; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.table-wrap { overflow-x: auto; }
+
+/* ---------- Weather ---------- */
+.wx-days { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.wx-day { text-align: center; }
+.wx-day .d { font-weight: 700; }
+.wx-day .ico { font-size: 2.4rem; line-height: 1.2; }
+.wx-day .t { font-size: 1.5rem; font-weight: 800; }
+.wx-day .t small { font-size: 1rem; font-weight: 600; color: var(--muted); }
+.wx-day .desc { color: var(--muted); font-size: .92rem; }
+.wx-day .meta { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 12px; font-size: .85rem; margin-top: 6px; }
+.wx-night { background: linear-gradient(135deg, #0b1730, #26165a); color: #fff; border: 0; }
+.wx-night h3 { color: var(--gold); }
+.wx-hours { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; margin-top: 10px; text-align: center; }
+.wx-hours div { background: rgba(255,255,255,.08); border-radius: 10px; padding: 8px 2px; font-size: .85rem; }
+.wx-hours div.mid { background: var(--gold); color: #1a1300; font-weight: 700; }
+.wx-hours b { display: block; font-size: 1.05rem; }
+@media (max-width: 420px) { .wx-hours { grid-template-columns: repeat(3, 1fr); } }
+.normals { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.normals div { background: var(--surface-2); border-radius: 12px; padding: 10px 12px; }
+.normals b { display: block; font-size: 1.15rem; }
+.normals span { font-size: .82rem; color: var(--muted); }
+
+/* ---------- Filters + cards ---------- */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.chip { font: inherit; font-size: .9rem; font-weight: 600; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+@media (prefers-color-scheme: dark) { .chip[aria-pressed="true"] { background: var(--gold); color: #1a1300; border-color: var(--gold); } }
+.place { display: flex; flex-direction: column; gap: 6px; }
+.place[hidden] { display: none; }
+.place .where { font-size: .86rem; color: var(--muted); }
+.place .tags { margin-bottom: 2px; }
+.place .foot { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .88rem; font-weight: 600; }
+.place.is-locked { border-left: 6px solid var(--gold); }
+
+.subsec { margin-top: 32px; }
+.subsec[hidden] { display: none; }
+.subhead { font-size: 1.3rem; letter-spacing: -.01em; margin-bottom: 4px; }
+.subnote { color: var(--muted); margin: 0 0 14px; max-width: 75ch; }
+.subsec .grid { margin-top: 12px; }
+
+/* ---------- Checklist ---------- */
+.check-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.check-list label { display: flex; gap: 10px; align-items: flex-start; padding: 6px 4px; border-radius: 8px; cursor: pointer; }
+.check-list label:hover { background: var(--surface-2); }
+.check-list input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--teal); flex: none; }
+.check-list input:checked + span { text-decoration: line-through; color: var(--muted); }
+.progress { height: 8px; background: var(--surface-2); border-radius: 99px; overflow: hidden; margin: 6px 0 12px; }
+.progress > div { height: 100%; width: 0; background: var(--teal); transition: width .25s; }
+.notes label { display: block; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-top: 10px; }
+.notes input, .notes textarea { width: 100%; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); margin-top: 4px; }
+
+footer { margin-top: 56px; padding: 28px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+
+/* ---------- Day-jump chips ---------- */
+.daynav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
+a.chip { display: inline-flex; align-items: center; text-decoration: none; }
+
+body { overflow-wrap: break-word; }
+
+/* ---------- Touch screens: comfortable tap targets ---------- */
+@media (pointer: coarse) {
+  .nav a { display: flex; align-items: center; min-height: 44px; }
+  .btn { min-height: 44px; padding: 8px 14px; }
+  .chip { min-height: 44px; padding: 8px 16px; }
+  .place .foot a, .tl-body .links a {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); text-decoration: none;
+  }
+  .check-list label { padding: 10px 6px; }
+  .check-list input { width: 24px; height: 24px; }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 700px) {
+  html { scroll-padding-top: 72px; }
+  section { padding: 32px 0 4px; }
+  .sec-head { margin-bottom: 14px; }
+  .card { padding: 14px 16px; }
+  .grid { gap: 12px; }
+  .callout { padding: 12px 14px; }
+  .small, .place .where, .tl-body p, .tl-body ul { font-size: .94rem; }
+  .tag { font-size: .75rem; }
+  footer { margin-top: 36px; }
+
+  /* shorter hero so the live status card sits near the top of the first screen */
+  .hero { padding-top: 30px; }
+  .hero-inner { padding-bottom: 84px; }
+  .hero p.lede { font-size: 1rem; margin-top: 10px; }
+  .bridge { height: 100px; }
+
+  /* nav: hint that it scrolls sideways */
+  .nav::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 28px; pointer-events: none; background: linear-gradient(to right, transparent, var(--bg)); }
+
+  /* filter chips: one swipeable row instead of three wrapped rows */
+  .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 2px 16px 8px; scrollbar-width: none; }
+  .filters::-webkit-scrollbar { display: none; }
+  .filters .chip { flex: none; }
+
+  .status .main { font-size: 1.25rem; }
+  .locked-card .big { font-size: 1.35rem; }
+  .day-head h3 { font-size: 1.2rem; }
+  .tl-body { padding: 12px 14px; }
+  .subhead { font-size: 1.2rem; }
+
+  /* weather: three compact day columns instead of three tall cards */
+  .wx-days { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .wx-day { padding: 12px 6px; }
+  .wx-day .ico { font-size: 1.9rem; }
+  .wx-day .t { font-size: 1.2rem; }
+  .wx-day .t small { font-size: .9rem; }
+  .wx-day .desc { font-size: .8rem; }
+  .wx-day .meta { flex-direction: column; align-items: center; gap: 2px; font-size: .78rem; }
+  .normals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  /* wide tables become stacked cards (labels come from each cell's data-label) */
+  .rtable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .rtable, .rtable tbody, .rtable tr, .rtable td { display: block; width: 100%; }
+  .rtable tr { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; background: var(--bg); }
+  .rtable tr:last-child { margin-bottom: 0; }
+  .rtable td { border: 0; padding: 3px 0; }
+  .rtable td:first-child { font-size: 1.02rem; padding-bottom: 4px; }
+  .rtable td[data-label]::before { content: attr(data-label) ": "; font-weight: 700; color: var(--muted); }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  .nav, .hero-sky, .bridge, .btn, .filters, .skip { display: none !important; }
+  .hero { background: none; color: #000; padding: 0; }
+  .hero p.lede { color: #000; }
+  .hero-inner { padding-bottom: 12px; }
+  body { background: #fff; color: #000; }
+  .card, .tl-body, .steps li { box-shadow: none; break-inside: avoid; }
+  section { padding-top: 20px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ======================= HERO ======================= -->
+<header class="hero" id="top">
+  <div class="hero-sky" id="sky" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow">Thu Dec 31, 2026 &rarr; Sat Jan 2, 2027</div>
+    <h1>Ringing in the New Year in San Francisco</h1>
+    <p class="lede">Everything for the trip in one place: the BART route from Livermore, a day-by-day plan, the forecast, where to eat, and what to see.</p>
+  </div>
+  <svg class="bridge" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <pattern id="susp" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="1.4" height="10" fill="#050914"/></pattern>
+    </defs>
+    <g fill="#050914" stroke="#050914">
+      <path d="M0 150 V112 H1200 V150 Z" stroke="none"/>
+      <path d="M0 108 Q200 90 360 24 Q600 150 840 24 Q1000 90 1200 108" fill="none" stroke-width="3"/>
+      <path d="M360 24 Q600 150 840 24 L840 112 L360 112 Z" fill="url(#susp)" stroke="none"/>
+      <path d="M0 108 Q200 90 360 24 L360 112 L0 112 Z" fill="url(#susp)" stroke="none"/>
+      <path d="M840 24 Q1000 90 1200 108 L1200 112 L840 112 Z" fill="url(#susp)" stroke="none"/>
+      <rect x="351" y="14" width="18" height="110" stroke="none"/>
+      <rect x="831" y="14" width="18" height="110" stroke="none"/>
+      <rect x="345" y="40" width="30" height="5" stroke="none"/><rect x="345" y="66" width="30" height="5" stroke="none"/><rect x="345" y="92" width="30" height="5" stroke="none"/>
+      <rect x="825" y="40" width="30" height="5" stroke="none"/><rect x="825" y="66" width="30" height="5" stroke="none"/><rect x="825" y="92" width="30" height="5" stroke="none"/>
+    </g>
+  </svg>
+</header>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#itinerary">Itinerary</a></li>
+      <li><a href="#getting-there">Getting there</a></li>
+      <li><a href="#weather">Weather</a></li>
+      <li><a href="#eat">Eat</a></li>
+      <li><a href="#do">Do</a></li>
+      <li><a href="#around">Getting around</a></li>
+      <li><a href="#tips">Tips</a></li>
+      <li><a href="#checklist">Checklist</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main" class="wrap">
+
+<!-- ======================= OVERVIEW ======================= -->
+<section id="overview">
+  <div class="sec-head"><h2>Overview</h2></div>
+
+  <div class="stack">
+    <div class="card status" id="status" aria-live="polite">
+      <div class="kicker" id="st-kicker">Trip status</div>
+      <div class="main" id="st-main">Loading…</div>
+      <div class="sub" id="st-sub"></div>
+      <div class="fw" id="st-fw" hidden></div>
+    </div>
+
+    <div class="grid cols-3">
+      <article class="card locked-card">
+        <span class="tag lock">Locked in</span>
+        <div class="big">🍽️ Abacá</div>
+        <div class="when">Thu Dec 31 · 6:45 PM</div>
+        <p class="muted small">Table for 3. Check your confirmation for the exact address and any holiday menu or deposit. Aim to arrive 10 minutes early.</p>
+        <div class="btn-row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Abac%C3%A1+restaurant+San+Francisco">Find on map</a></div>
+      </article>
+      <article class="card locked-card">
+        <span class="tag lock">Locked in</span>
+        <div class="big">🎆 New Year's fireworks</div>
+        <div class="when">Thu Dec 31 · Midnight</div>
+        <p class="muted small">Over the bay on the Embarcadero waterfront. Your hotel is a short walk from the Fisherman's Wharf piers, so you can watch and walk home. See the <a href="#fireworks">viewing plan</a>.</p>
+      </article>
+      <article class="card locked-card">
+        <span class="tag lock">Locked in</span>
+        <div class="big">🖼️ SFMOMA</div>
+        <div class="when">Suggested: Fri Jan 1 afternoon</div>
+        <p class="muted small">151 3rd St. Confirm New Year's Day hours first thing tomorrow. If it's closed Friday, swap to Saturday morning.</p>
+        <div class="btn-row"><a class="btn" target="_blank" rel="noopener" href="https://www.sfmoma.org/visit/">Hours &amp; tickets</a></div>
+      </article>
+    </div>
+
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>Trip basics</h3>
+        <dl class="fact grid" style="gap:12px;margin:0">
+          <div><dt>Travelers</dt><dd>2 adults + 1 teen (13)</dd></div>
+          <div><dt>Dates</dt><dd>Thu Dec 31, 2026 → Sat Jan 2, 2027 (2 nights)</dd></div>
+          <div>
+            <dt>Hotel</dt>
+            <dd>Hyatt Centric Fisherman's Wharf<br><span class="muted" style="font-weight:500">555 N Point St, San Francisco, CA 94133</span></dd>
+            <div class="btn-row">
+              <button class="btn" data-copy="555 N Point St, San Francisco, CA 94133">Copy address</button>
+              <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=555+N+Point+St+San+Francisco+CA+94133">Map</a>
+            </div>
+          </div>
+          <div>
+            <dt>Leaving from</dt>
+            <dd>821 Camden Common, Livermore, CA</dd>
+            <div class="btn-row"><button class="btn" data-copy="821 Camden Common, Livermore, CA">Copy address</button></div>
+          </div>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Do these tomorrow morning</h3>
+        <ul class="small" style="display:grid;gap:6px">
+          <li>Confirm the Abacá reservation (time, party of 3, address).</li>
+          <li>Check <a target="_blank" rel="noopener" href="https://www.sfmoma.org/visit/">SFMOMA holiday hours</a> and book timed tickets.</li>
+          <li>Look at the <a href="#weather">forecast</a> and pack the rain layer if needed.</li>
+          <li>Check the <a target="_blank" rel="noopener" href="https://www.bart.gov/">BART</a> app for service alerts and pick your train.</li>
+          <li>Pick a fireworks spot and a "if we get separated" meeting point (see <a href="#tips">Tips</a>).</li>
+          <li>Ask the hotel to hold your bags if you arrive before check-in.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ITINERARY ======================= -->
+<section id="itinerary">
+  <div class="sec-head">
+    <h2>Day-by-day itinerary</h2>
+    <p>Times are Pacific. Gold items are the plans you've already made. The rest are suggestions, so swap freely. The highlighted card is the next thing on the clock.</p>
+  </div>
+
+  <div class="daynav" role="navigation" aria-label="Jump to a day">
+    <a class="chip" href="#day1">Thu Dec 31</a>
+    <a class="chip" href="#day2">Fri Jan 1</a>
+    <a class="chip" href="#day3">Sat Jan 2</a>
+  </div>
+
+  <!-- DAY 1 -->
+  <div class="day" id="day1">
+    <div class="day-head"><h3>Thursday, Dec 31</h3><span class="theme">Travel, dinner at Abacá, midnight fireworks</span></div>
+    <ol class="timeline">
+      <li class="tl-item" data-time="2026-12-31T12:30:00-08:00">
+        <div class="tl-time">12:30 PM</div>
+        <div class="tl-body">
+          <h4>Uber from home to Dublin/Pleasanton BART</h4>
+          <span class="tag transit">Transit</span>
+          <p>Request the ride around 12:20 PM. It's about 20–25 minutes from 821 Camden Common to the station. Set the destination to <em>Dublin/Pleasanton BART Station</em> (5801 Owens Dr, Pleasanton).</p>
+          <p class="muted small">Leaving at 12:30 gets you to the hotel around 2:45 PM and leaves an easy afternoon before the 6:45 dinner. The latest realistic departure is about 3:30 PM, which means going from BART straight to dinner with no hotel stop.</p>
+          <div class="links">
+            <a target="_blank" rel="noopener" href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Dublin%2FPleasanton%20BART&dropoff%5Bformatted_address%5D=5801%20Owens%20Dr%2C%20Pleasanton%2C%20CA%2094588">Open Uber to BART</a>
+          </div>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T13:10:00-08:00">
+        <div class="tl-time">~1:10 PM</div>
+        <div class="tl-body">
+          <h4>BART Blue line toward Daly City → Embarcadero</h4>
+          <span class="tag transit">Transit</span>
+          <p>The ride is roughly 50–55 minutes. Tap in with Clipper or a BART ticket. Dublin/Pleasanton is the end of the line, so you'll get seats. Take any train that gets you to <strong>Embarcadero</strong> by about 2:15 PM.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T14:10:00-08:00">
+        <div class="tl-time">~2:10 PM</div>
+        <div class="tl-body">
+          <h4>Embarcadero → hotel</h4>
+          <span class="tag transit">Transit</span>
+          <p><strong>Fastest:</strong> Uber/Lyft from the Embarcadero station to 555 N Point St (about 15–20 min). <strong>Scenic:</strong> the F-line historic streetcar along the waterfront (about 25–30 min, with bags), if you have time to spare.</p>
+          <div class="links">
+            <a target="_blank" rel="noopener" href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Hyatt%20Centric%20Fisherman%27s%20Wharf&dropoff%5Bformatted_address%5D=555%20N%20Point%20St%2C%20San%20Francisco%2C%20CA%2094133">Open Uber to hotel</a>
+          </div>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T14:45:00-08:00">
+        <div class="tl-time">~2:45 PM</div>
+        <div class="tl-body">
+          <h4>Arrive at Hyatt Centric</h4>
+          <p>Check-in is usually mid-afternoon, so your room may be ready, or the front desk can hold your bags. Confirm the times at the desk.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T15:30:00-08:00">
+        <div class="tl-time">~3:30 PM</div>
+        <div class="tl-body">
+          <h4>Settle in, then wander the Wharf</h4>
+          <span class="tag idea">Idea</span>
+          <p>Visit the sea lions at Pier 39 and the antique arcade at Musée Mécanique (Pier 45), or walk over to Ghirardelli Square. Keep snacks small, since dinner is at 6:45, though a treat from Norman's Ice Cream (in the Cannery, 1–9 PM) or The Baked Bear (12:30–8 PM) won't hurt. Check holiday hours for each stop.</p>
+          <p class="muted small">Put phones and power banks on the charger whenever you're back at the room. It's going to be a long night.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T17:00:00-08:00">
+        <div class="tl-time">~5:00 PM</div>
+        <div class="tl-body">
+          <h4>Sunset stroll</h4>
+          <span class="tag idea">Idea</span>
+          <p>Sunset is around 5:00 PM. Walk west to Aquatic Park and the Hyde Street Pier for the best light, or east to Pier 39.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T17:45:00-08:00">
+        <div class="tl-time">~5:45 PM</div>
+        <div class="tl-body">
+          <h4>Freshen up and head to dinner</h4>
+          <span class="tag transit">Transit</span>
+          <p>It's dark and chilly by dinnertime, so wear a warm layer. Check the restaurant's address on your confirmation. If it isn't an easy walk from the hotel, book an Uber for about 6:15 PM, since New Year's Eve pickups can be slow and pricey.</p>
+        </div>
+      </li>
+      <li class="tl-item locked" data-time="2026-12-31T18:45:00-08:00">
+        <div class="tl-time">6:45 PM</div>
+        <div class="tl-body">
+          <h4>Dinner at Abacá</h4>
+          <span class="tag lock">Locked in</span>
+          <p>Table for 3. Arrive by 6:35 PM. If you're running late, call the restaurant before you're 10 minutes behind. Holiday seatings sometimes have a set menu or a time limit, so check your confirmation, and plan to be done by about 8:30–9:00 PM.</p>
+          <div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Abac%C3%A1+restaurant+San+Francisco">Map</a></div>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T21:00:00-08:00">
+        <div class="tl-time">~9:00 PM</div>
+        <div class="tl-body">
+          <h4>Back to the hotel to rest and layer up</h4>
+          <p>Put on your warmest layers, hats and gloves. Fill a bottle, use the restroom, and charge phones to 100%. If you want dessert after dinner, the Original Ghirardelli shop is open until 11 PM on Thursdays (about a 14-minute walk).</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2026-12-31T22:45:00-08:00">
+        <div class="tl-time">~10:45 PM</div>
+        <div class="tl-body">
+          <h4>Head to your viewing spot</h4>
+          <span class="tag idea">Plan</span>
+          <p>Aim to be settled by about 11:15 PM. Waterfront crowds fill in fast, and some streets close to cars.</p>
+        </div>
+      </li>
+      <li class="tl-item locked" data-time="2027-01-01T00:00:00-08:00" id="fireworks">
+        <div class="tl-time">12:00 AM</div>
+        <div class="tl-body">
+          <h4>🎆 New Year's fireworks</h4>
+          <span class="tag lock">Locked in</span>
+          <p>The city's show is launched over the bay along the northeast waterfront. Fisherman's Wharf and Pier 39 are walkable from your hotel, and the Embarcadero has long waterfront stretches with good sightlines. Confirm the launch location and any road closures or ticketed parties on <a target="_blank" rel="noopener" href="https://www.sftravel.com/">sftravel.com</a> or <a target="_blank" rel="noopener" href="https://www.pier39.com/">pier39.com</a> in the morning.</p>
+          <ul>
+            <li>Pick a spot with a clear view to the east or southeast over the water, away from building edges.</li>
+            <li>Expect the show to last about 10–15 minutes. Cell service gets congested, so agree on a meeting point first.</li>
+            <li>Heavy fog or low cloud can hide the higher bursts. The forecast section shows the midnight outlook.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-01T00:30:00-08:00">
+        <div class="tl-time">~12:30 AM</div>
+        <div class="tl-body">
+          <h4>Walk back to the hotel</h4>
+          <p>Don't try to get an Uber near the waterfront right after midnight. It's slow and surge-priced. Walk back with the crowd, or wait 20 minutes for it to thin out.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day" id="day2">
+    <div class="day-head"><h3>Friday, Jan 1</h3><span class="theme">Slow morning, cable car, Lombard Street, SFMOMA</span></div>
+    <div class="callout info" style="margin-bottom:10px"><strong>Holiday note:</strong> New Year's Day runs on reduced schedules. Muni runs a holiday schedule, and some restaurants and attractions close or open late. Confirm hours before heading out.</div>
+    <ol class="timeline">
+      <li class="tl-item" data-time="2027-01-01T09:30:00-08:00">
+        <div class="tl-time">9:30 AM</div>
+        <div class="tl-body">
+          <h4>Sleep in, then brunch</h4>
+          <span class="tag idea">Idea</span>
+          <p>You'll want the extra hours after midnight, and the spots near the hotel serve until about 1:30–2 PM. Hollywood Cafe is across the street (8 AM–2 PM). Eight AM Brunch (open 8 AM–1:30 PM on Jan 1) and Board and Drink are next door to each other; get to Eight AM shortly after 8 to beat the line. Mama's on Washington Square is the North Beach alternative (a 14-minute walk). See <a href="#eat">Eat</a>.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-01T11:30:00-08:00">
+        <div class="tl-time">11:30 AM</div>
+        <div class="tl-body">
+          <h4>Cable car up Russian Hill to Lombard Street</h4>
+          <span class="tag idea">Idea</span>
+          <p>Board the Powell–Hyde line near Aquatic Park, ride over the hill, and hop off at Lombard to walk down the "crookedest street." Then walk back down to the Wharf, or continue to Union Square.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-01T13:15:00-08:00">
+        <div class="tl-time">1:15 PM</div>
+        <div class="tl-body">
+          <h4>Lunch in North Beach / Chinatown</h4>
+          <span class="tag idea">Idea</span>
+          <p>Crab cioppino at Sotto Mare, a classic Italian-American meal at Original Joe's (both open 11:30 AM–10 PM on regular Fridays), handmade pasta at Piccolo Forno, pizza at Tony's, or focaccia from Liguria Bakery. Grab a Chinatown dim sum takeaway on the way to SFMOMA. Check holiday hours.</p>
+        </div>
+      </li>
+      <li class="tl-item locked" data-time="2027-01-01T14:45:00-08:00">
+        <div class="tl-time">~2:45 PM</div>
+        <div class="tl-body">
+          <h4>SFMOMA</h4>
+          <span class="tag lock">Locked in</span> <span class="tag warn">Confirm hours</span>
+          <p>151 3rd St. Plan 2–2.5 hours and buy timed tickets online. Youth 18 and under are typically free, but confirm. The museum is usually closed Wednesdays, and you should check the New Year's Day hours. <strong>If it's closed Friday, do it Saturday morning instead.</strong></p>
+          <p class="muted small">From the Wharf: Uber (about 20 min), or the Powell–Mason cable car to Powell &amp; Market plus a 10–15 minute walk. Yerba Buena Gardens next door is good for a break.</p>
+          <div class="links">
+            <a target="_blank" rel="noopener" href="https://www.sfmoma.org/visit/">Hours &amp; tickets</a>
+            <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SFMOMA+151+3rd+St+San+Francisco">Map</a>
+          </div>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-01T17:30:00-08:00">
+        <div class="tl-time">~5:30 PM</div>
+        <div class="tl-body">
+          <h4>Dinner</h4>
+          <span class="tag idea">Idea</span>
+          <p>Abacá was your big meal, so tonight can be as casual or as fancy as you like. Easy options near the hotel: Surisan (Korean, dinner 5–8:45 PM), Cioppino's (kids' menu, open until 10 PM on Fridays) or The Buena Vista (kitchen until 9:30 PM, no reservations). For a sit-down spot like The Slanted Door, Tadich Grill or Scoma's, reserve today. See <a href="#eat">Eat</a>.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-01T20:00:00-08:00">
+        <div class="tl-time">~8:00 PM</div>
+        <div class="tl-body">
+          <h4>Easy evening</h4>
+          <span class="tag idea">Idea</span>
+          <p>After a late night, an early one is welcome. Take a waterfront walk and get dessert: the Original Ghirardelli shop is open until midnight on Fridays, and Norman's Ice Cream in the Cannery is open until 9 PM.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="day" id="day3">
+    <div class="day-head"><h3>Saturday, Jan 2</h3><span class="theme">One more morning, Ferry Building, BART home</span></div>
+    <ol class="timeline">
+      <li class="tl-item" data-time="2027-01-02T08:30:00-08:00">
+        <div class="tl-time">8:30 AM</div>
+        <div class="tl-body">
+          <h4>Breakfast and check-out</h4>
+          <p>Check-out is usually around 11 AM (confirm at the desk). The bell desk can hold your bags for the morning. The breakfast spots near the hotel are open again (see <a href="#eat">Eat</a>), and Mama's on Washington Square stays open until 3 PM on weekends.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-02T09:45:00-08:00">
+        <div class="tl-time">~9:45 AM</div>
+        <div class="tl-body">
+          <h4>One last Wharf-area stop</h4>
+          <span class="tag idea">Idea</span>
+          <p>Pick one: Musée Mécanique (arcade, free entry), Aquarium of the Bay (Pier 39), the USS Pampanito submarine (Pier 45), or Hyde Street Pier's historic ships. Backup for SFMOMA if it was closed Friday.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-02T12:00:00-08:00">
+        <div class="tl-time">~12:00 PM</div>
+        <div class="tl-body">
+          <h4>Collect bags → Ferry Building</h4>
+          <span class="tag transit">Transit</span>
+          <p>Uber to the Ferry Building (about 15 min), or the F-line streetcar (about 25 min). On Saturdays the Ferry Plaza Farmers Market runs outside until about 2 PM, with plenty of lunch options inside.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-02T14:15:00-08:00">
+        <div class="tl-time">~2:15 PM</div>
+        <div class="tl-body">
+          <h4>BART from Embarcadero → Dublin/Pleasanton</h4>
+          <span class="tag transit">Transit</span>
+          <p>Take the Blue line toward <strong>Dublin/Pleasanton</strong>. Weekend trains run less often (about every 20 minutes), so check the app. The ride is roughly 50–55 minutes.</p>
+        </div>
+      </li>
+      <li class="tl-item" data-time="2027-01-02T15:30:00-08:00">
+        <div class="tl-time">~3:30 PM</div>
+        <div class="tl-body">
+          <h4>Uber home from Dublin/Pleasanton</h4>
+          <span class="tag transit">Transit</span>
+          <p>Request it as the train pulls into the station. It's about 20–25 minutes back to Camden Common.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+
+  <div class="callout rain" style="margin-top:22px">
+    <strong>Rainy-day backups:</strong> Exploratorium (Pier 15), California Academy of Sciences, Aquarium of the Bay, Musée Mécanique, Cable Car Museum, SFMOMA and Yerba Buena's museums. Jump to <a href="#do">Do</a> and use the <em>Museums</em> filter.
+  </div>
+</section>
+
+<!-- ======================= GETTING THERE ======================= -->
+<section id="getting-there">
+  <div class="sec-head">
+    <h2>Getting there &amp; back</h2>
+    <p>Livermore → Dublin/Pleasanton BART → San Francisco. The ride itself takes about an hour. Door to door, plan on 2½–3 hours.</p>
+  </div>
+  <div class="grid cols-2">
+    <div>
+      <h3 style="margin-bottom:10px">Outbound (Thu Dec 31)</h3>
+      <ol class="steps">
+        <li><div><h4>Uber to Dublin/Pleasanton BART</h4><p>821 Camden Common → 5801 Owens Dr, Pleasanton. About 20–25 min. Book a few minutes early, since holiday demand can be unpredictable.</p></div></li>
+        <li><div><h4>Pay and tap in</h4><p>Use a Clipper card or add Clipper to your phone's wallet. A paper ticket also works. The fare for this trip is roughly $7–9 per adult one way, and the teen may qualify for a youth fare. Check the <a target="_blank" rel="noopener" href="https://www.bart.gov/tickets">BART fare calculator</a> for exact amounts.</p></div></li>
+        <li><div><h4>Take the Blue line toward Daly City</h4><p>Ride about 50–55 minutes. Stops include West Dublin/Pleasanton, Castro Valley, Lake Merritt, 12th St Oakland, then through the Transbay Tube to Embarcadero.</p></div></li>
+        <li><div><h4>Exit at Embarcadero</h4><p>Take the exit toward the Embarcadero/Ferry Building. From there, take an Uber (15–20 min) or the F-line streetcar to Fisherman's Wharf.</p></div></li>
+      </ol>
+    </div>
+    <div>
+      <h3 style="margin-bottom:10px">Return (Sat Jan 2)</h3>
+      <ol class="steps">
+        <li><div><h4>Get to Embarcadero or Powell St station</h4><p>Embarcadero is the simplest, with the Ferry Building next door for lunch. Powell St works too if you're coming from Union Square.</p></div></li>
+        <li><div><h4>Board toward Dublin/Pleasanton</h4><p>Make sure the train's destination sign says <em>Dublin/Pleasanton</em>. Not every train on the platform goes your way.</p></div></li>
+        <li><div><h4>Ride to the end of the line</h4><p>About 50–55 minutes. You can't miss the stop, since it's the terminus.</p></div></li>
+        <li><div><h4>Uber home</h4><p>Order it as you arrive. Pick-up is at the station's drop-off area.</p></div></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>Working backward from 6:45 PM at Abacá</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Step</th><th>Comfortable plan</th><th>Latest realistic</th></tr></thead>
+        <tbody>
+          <tr><td>Sit down at Abacá</td><td>6:45 PM</td><td>6:45 PM</td></tr>
+          <tr><td>Reach hotel</td><td>~2:45 PM</td><td>skip (go straight to dinner)</td></tr>
+          <tr><td>Arrive Embarcadero BART</td><td>~2:10 PM</td><td>~5:15 PM</td></tr>
+          <tr><td>Train leaves Dublin/Pleasanton</td><td>~1:10 PM</td><td>~4:20 PM</td></tr>
+          <tr><td>Uber leaves Camden Common</td><td><strong>12:30 PM</strong></td><td>~3:30 PM</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small" style="margin-top:8px">Estimates only. Check the BART app for real departure times and use an Uber/Lyft for the last leg when you're on a deadline.</p>
+  </div>
+</section>
+
+<!-- ======================= WEATHER ======================= -->
+<section id="weather">
+  <div class="sec-head">
+    <h2>Weather</h2>
+    <p>San Francisco in winter is mild but damp and breezy, and the waterfront feels colder than the temperature suggests. The forecast below loads live when you're online.</p>
+  </div>
+
+  <div id="wx-rain" class="callout rain" hidden style="margin-bottom:16px"></div>
+
+  <div id="wx-live" aria-live="polite">
+    <div class="card"><p class="muted" id="wx-status">Loading the forecast for Fisherman's Wharf…</p></div>
+  </div>
+
+  <div class="grid cols-2" style="margin-top:16px">
+    <div class="card">
+      <h3>Typical late Dec / early Jan</h3>
+      <div class="normals">
+        <div><b>~57–59°F</b><span>average daytime high</span></div>
+        <div><b>~46–48°F</b><span>average overnight low</span></div>
+        <div><b>~10 days</b><span>with some rain per month</span></div>
+        <div><b>~5:00 PM</b><span>sunset on Dec 31</span></div>
+      </div>
+      <p class="muted small" style="margin-top:10px">General climate averages, not a forecast. Winter storms can bring heavy rain and wind, and clear nights can be chilly at the water.</p>
+    </div>
+    <div class="card">
+      <h3>What that means for you</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li><strong>Midnight on the water</strong> will probably feel like the 40s. Wear a warm hat, gloves, scarf, and a windproof layer.</li>
+        <li><strong>Rain:</strong> a hooded rain jacket beats an umbrella on a windy, crowded waterfront.</li>
+        <li><strong>Layers all day.</strong> It can go from sunny to foggy and breezy in an hour. Bring a light jacket for the afternoon.</li>
+        <li><strong>Shoes:</strong> comfortable and water-resistant. You'll walk a lot, and hills are steep.</li>
+        <li>Low winter sun on the water causes glare, so sunglasses help.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="small muted" style="margin-top:10px">Official forecast: <a target="_blank" rel="noopener" href="https://forecast.weather.gov/MapClick.php?lat=37.8077&lon=-122.4170">National Weather Service for Fisherman's Wharf</a></p>
+</section>
+
+<!-- ======================= EAT ======================= -->
+<section id="eat">
+  <div class="sec-head">
+    <h2>Where to eat</h2>
+    <p>Your Abacá dinner on Dec 31 is the anchor. Everything else is grouped by meal, with prices per person, what to order, and hours. Dec 31 is a Thursday and Jan 1 is a Friday.</p>
+  </div>
+  <div class="callout" style="margin-bottom:16px">
+    <strong>Hours:</strong> these are each place's regular hours from your notes. Only Eight AM Brunch is listed specifically for Dec 31 and Jan 1. Holiday hours can differ, so call or check before you walk over.
+  </div>
+  <div class="filters" role="group" aria-label="Filter restaurants" data-filter-group="eat">
+    <button class="chip" aria-pressed="true" data-f="all">All</button>
+    <button class="chip" aria-pressed="false" data-f="near">Near the hotel</button>
+    <button class="chip" aria-pressed="false" data-f="u30">Under $30 / person</button>
+    <button class="chip" aria-pressed="false" data-f="walkin">Walk-in only</button>
+    <button class="chip" aria-pressed="false" data-f="rsv">Reserve ahead</button>
+    <button class="chip" aria-pressed="false" data-f="special">Special occasion</button>
+  </div>
+
+  <div class="grid cols-3">
+    <article class="card place is-locked" data-tags="rsv" data-pin="1">
+      <div class="tags"><span class="tag lock">Locked in</span></div>
+      <h3>Abacá</h3>
+      <div class="where">Dec 31 · 6:45 PM · table for 3</div>
+      <p class="small">Your reservation. Check the confirmation for the address, menu, and any deposit or cancellation rules. Mention any allergies when you arrive.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Abac%C3%A1+restaurant+San+Francisco">Map</a></div>
+    </article>
+  </div>
+
+  <div class="subsec">
+    <h3 class="subhead">Breakfast &amp; brunch</h3>
+    <p class="subnote">Steps from your hotel. All of these are a 3–5 minute walk from 555 N Point St, except Mama's, which is a 14-minute walk into North Beach.</p>
+    <div class="grid cols-3">
+    <article class="card place" data-tags="near u30 rsv">
+      <div class="tags"><span class="tag idea">Brunch</span> <span class="tag rsv">Takes reservations</span></div>
+      <h3>Hollywood Cafe</h3>
+      <div class="where">$20–30 per person · 4.5★ (2.7K) · Across the street from the hotel</div>
+      <p class="small"><strong>Why go:</strong> Literally across the street from your hotel, serving huge portions of classic American breakfast paired with signature overflowing bowls of fresh fruit.</p>
+      <p class="small"><strong>Order:</strong> Denver Omelette, Chilaquiles, Avocado Toast, and an Ube Latte.</p>
+      <p class="small"><strong>Hours:</strong> Open daily 8:00 a.m.–2:00 p.m.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hollywood+Cafe+Fisherman%27s+Wharf+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="near u30">
+      <div class="tags"><span class="tag idea">Brunch</span></div>
+      <h3>Eight AM Brunch</h3>
+      <div class="where">$20–30 per person · 4.6★ (2.2K) · About 5 minutes away</div>
+      <p class="small"><strong>Why go:</strong> Bright, fast-paced cafe 5 minutes away with unlimited Equator drip coffee refills and strong vegetarian/gluten-free options.</p>
+      <p class="small"><strong>Order:</strong> Banana Nutella Crepe, Banana Nut Waffle, and Avocado Toast Three Ways.</p>
+      <p class="small"><strong>Hours:</strong> Open 8:00 a.m.–1:30 p.m. on Dec. 31 and Jan. 1.</p>
+      <p class="small"><strong>Tip:</strong> Arrive shortly after 8:00 a.m. to beat the line.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Eight+AM+Brunch+Fisherman%27s+Wharf+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="near u30 walkin">
+      <div class="tags"><span class="tag idea">Brunch</span> <span class="tag walk">Walk-in only</span></div>
+      <h3>Board and Drink</h3>
+      <div class="where">$20–30 per person · 4.8★ (382) · Next door to Eight AM</div>
+      <p class="small"><strong>Why go:</strong> Right next door to Eight AM, famous for shareable sweet-and-savory breakfast boards and massive burritos.</p>
+      <p class="small"><strong>Order:</strong> Pancake and French Toast Board, Bacon, Cheddar, and Scallion Stuffed Pancakes, and Lox Benedict.</p>
+      <p class="small"><strong>Hours:</strong> Open 8:00 a.m.–1:30 p.m. (walk-ins only; no reservations).</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Board+and+Drink+Fisherman%27s+Wharf+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="near u30 rsv">
+      <div class="tags"><span class="tag idea">Brunch</span> <span class="tag rsv">Takes reservations</span></div>
+      <h3>Darren's Café</h3>
+      <div class="where">$20–30 per person · 4.6★ (1.0K) · About 4 minutes away</div>
+      <p class="small"><strong>Why go:</strong> Casual, no-wait local favorite 4 minutes away that serves both American diner breakfasts and Vietnamese pho/rice plates. Great if your group wants different things.</p>
+      <p class="small"><strong>Order:</strong> F4. Crab Benedict (Seasonal), B2. French Toast Combo, or steaming bowls of beef/chicken pho.</p>
+      <p class="small"><strong>Hours:</strong> Open 7:30 a.m.–1:30 p.m.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Darren%27s+Cafe+Fisherman%27s+Wharf+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="u30 walkin">
+      <div class="tags"><span class="tag idea">Brunch</span> <span class="tag walk">Walk-in only</span></div>
+      <h3>Mama's on Washington Square</h3>
+      <div class="where">$20–30 per person · 4.4★ (3.2K) · North Beach, 14-minute walk</div>
+      <p class="small"><strong>Why go:</strong> Iconic 1951 North Beach brunch institution overlooking Washington Square Park with house-baked breads and jams.</p>
+      <p class="small"><strong>Order:</strong> Smoked Salmon Scramble, Apple Pan Dore, and Mama's Old Fashioned Buttermilk Pancakes.</p>
+      <p class="small"><strong>Hours:</strong> Open 8:00 a.m.–2:00 p.m. weekdays, 8:00 a.m.–3:00 p.m. weekends (walk-ins only; expect a line).</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mama%27s+on+Washington+Square+San+Francisco">Directions</a></div>
+    </article>
+    </div>
+  </div>
+
+  <div class="subsec">
+    <h3 class="subhead">Casual lunch &amp; comfort food in Fisherman's Wharf</h3>
+    <p class="subnote">Easy, filling meals that suit a teenager, plus a few Wharf classics.</p>
+    <div class="grid cols-3">
+    <article class="card place" data-tags="near u30 rsv">
+      <div class="tags"><span class="tag idea">Korean</span> <span class="tag rsv">Reservation recommended</span></div>
+      <h3>Surisan</h3>
+      <div class="where">$20–30 per person · 4.5★ (2.3K) · Right across from the hotel</div>
+      <p class="small"><strong>Why go:</strong> Modern Korean-American spot right across from your hotel, one of the highest-quality casual dinner and brunch spots in the Wharf, with big portions that teenagers love.</p>
+      <p class="small"><strong>Order:</strong> Korean Fried Chicken Half &amp; Half, Bulgogi Fried Rice, Pimped Up Ramyun, and Millionaire's Bacon Sampler Platter.</p>
+      <p class="small"><strong>Hours:</strong> Lunch/brunch 9:00 a.m.–1:45 p.m. (until 2:45 p.m. Sat); dinner 5:00–8:45 p.m.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Surisan+Fisherman%27s+Wharf+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="u30 walkin">
+      <div class="tags"><span class="tag idea">Historic bar &amp; kitchen</span> <span class="tag walk">Walk-in only</span></div>
+      <h3>The Buena Vista</h3>
+      <div class="where">$20–30 per person · 4.6★ (8.5K) · 11-minute walk west, at the Powell-Hyde cable car turnaround</div>
+      <p class="small"><strong>Why go:</strong> Historic 1916 saloon right at the Powell-Hyde cable car turnaround, famous for inventing American Irish coffee for the adults while serving hearty comfort food for everyone.</p>
+      <p class="small"><strong>Order:</strong> Buena Vista Irish Coffee, Hot Pastrami on Rye with Fries, and Clam Chowder Sourdough Bread Bowl.</p>
+      <p class="small"><strong>Hours:</strong> Kitchen open until 9:30 p.m. daily (bar open until 11:00 p.m. Thu, midnight Fri–Sat; first-come, first-served seating).</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=The+Buena+Vista+Cafe+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="near">
+      <div class="tags"><span class="tag idea">Kids' menu</span></div>
+      <h3>Cioppino's</h3>
+      <div class="where">$20–40 per person · 4.3★ (6.4K) · 8 minutes away</div>
+      <p class="small"><strong>Why go:</strong> Easygoing, checkered-tablecloth Italian-seafood spot 8 minutes away with a dedicated kids' menu, burgers, pizza, and award-winning chowder.</p>
+      <p class="small"><strong>Order:</strong> Bread Bowl Clam Chowder, Cioppino Seafood Stew, and Fish and Chips.</p>
+      <p class="small"><strong>Hours:</strong> Open until 9:30 p.m. Thu and 10:00 p.m. Fri–Sat.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cioppino%27s+Fisherman%27s+Wharf+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="near">
+      <div class="tags"><span class="tag idea">Only in SF</span></div>
+      <h3>Boudin Bakery</h3>
+      <div class="where">160 Jefferson St · Fisherman's Wharf</div>
+      <p class="small">Clam chowder in a sourdough bread bowl. A very SF quick dinner, and the bakery's window shows the bread being made.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Boudin+Bakery+160+Jefferson+St+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="near">
+      <div class="tags"><span class="tag idea">Bay views</span></div>
+      <h3>Fog Harbor Fish House</h3>
+      <div class="where">Pier 39 · Fisherman's Wharf</div>
+      <p class="small">Seafood with views of the bay and Golden Gate. Convenient if you want to eat a short walk from the hotel. Check hours for Dec 31.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fog+Harbor+Fish+House+Pier+39+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="special near">
+      <div class="tags"><span class="tag idea">Classic seafood</span></div>
+      <h3>Scoma's</h3>
+      <div class="where">Pier 47, 1965 Al Scoma Way · Fisherman's Wharf</div>
+      <p class="small">Longtime waterfront seafood restaurant: crab, cioppino, fresh fish. A reliable Wharf dinner that's good for a teen.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Scoma%27s+Pier+47+San+Francisco">Map</a></div>
+    </article>
+    </div>
+  </div>
+
+  <div class="subsec">
+    <h3 class="subhead">North Beach dinners</h3>
+    <p class="subnote">A 10–15 minute walk south. Walking up Columbus Avenue into North Beach gives you much better food value and neighborhood energy than the tourist-heavy piers.</p>
+    <div class="grid cols-3">
+    <article class="card place" data-tags="rsv">
+      <div class="tags"><span class="tag idea">Seafood</span> <span class="tag rsv">Reservation recommended</span></div>
+      <h3>Sotto Mare</h3>
+      <div class="where">$30–70 per person · 4.6★ (5.4K) · North Beach</div>
+      <p class="small"><strong>Why go:</strong> Lively, old-school North Beach oysteria famous across the city for generous portions of Italian-style seafood.</p>
+      <p class="small"><strong>Order:</strong> The Best Damn Crab Cioppino with Seafood (easily shared by two), Boston Clam Chowder, and Fettuccine with Bay Scallops.</p>
+      <p class="small"><strong>Hours:</strong> Open 11:30 a.m.–9:00 p.m. Thu, 11:30 a.m.–10:00 p.m. Fri–Sat.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Sotto+Mare+North+Beach+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="rsv">
+      <div class="tags"><span class="tag idea">Italian-American</span> <span class="tag rsv">Reservation recommended</span></div>
+      <h3>Original Joe's</h3>
+      <div class="where">$30–80 per person · 4.5★ (3.6K) · North Beach, on Washington Square Park</div>
+      <p class="small"><strong>Why go:</strong> Classic red-leather-booth San Francisco institution right on Washington Square Park with tuxedoed waiters, an open kitchen, and huge Italian-American portions.</p>
+      <p class="small"><strong>Order:</strong> Joe's Prime Rib Dip, 16 Oz Ribeye Steak, House Made Tiramisu, and Zanze's Cheesecake.</p>
+      <p class="small"><strong>Hours:</strong> Open 4:00–10:00 p.m. Thu, 11:30 a.m.–10:00 p.m. Fri, 11:00 a.m.–10:00 p.m. Sat.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Original+Joe%27s+North+Beach+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="u30 rsv">
+      <div class="tags"><span class="tag idea">Italian</span> <span class="tag rsv">Takes reservations</span></div>
+      <h3>Piccolo Forno</h3>
+      <div class="where">$20–30 per person · 4.6★ (2.5K) · North Beach, Columbus Ave</div>
+      <p class="small"><strong>Why go:</strong> Warm, reasonably priced neighborhood trattoria on Columbus Ave serving handmade pastas and Roman-style pinsa pizzas.</p>
+      <p class="small"><strong>Order:</strong> Spaghetti Alla Carbonara, Lasagna Classica, and Torta Della Nonna.</p>
+      <p class="small"><strong>Hours:</strong> Open 11:45 a.m.–10:00 p.m.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Piccolo+Forno+Columbus+Ave+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="">
+      <div class="tags"><span class="tag idea">Teen-approved</span></div>
+      <h3>Tony's Pizza Napoletana</h3>
+      <div class="where">1570 Stockton St · North Beach</div>
+      <p class="small">Award-winning pizza in several styles. A good pairing with a stroll around Washington Square. Expect a wait at peak times.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tony%27s+Pizza+Napoletana+1570+Stockton+St+San+Francisco">Map</a></div>
+    </article>
+    </div>
+  </div>
+
+  <div class="subsec">
+    <h3 class="subhead">Special occasion</h3>
+    <p class="subnote">Book these ahead. Some are likely full for this trip, so check for cancellations.</p>
+    <div class="grid cols-3">
+    <article class="card place" data-tags="special rsv near">
+      <div class="tags"><span class="tag warn">Book far ahead</span></div>
+      <h3>Gary Danko</h3>
+      <div class="where">800 North Point St · near the hotel</div>
+      <p class="small">Acclaimed prix-fixe fine dining a few blocks from your hotel. Tables are usually booked weeks ahead, so treat it as a stretch for this trip and check for cancellations.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gary+Danko+800+North+Point+St+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="special rsv">
+      <div class="tags"><span class="tag idea">Ferry Building</span></div>
+      <h3>The Slanted Door</h3>
+      <div class="where">1 Ferry Building · Embarcadero</div>
+      <p class="small">Modern Vietnamese with bay views. Pair it with a Ferry Building wander on your way home Saturday. Reserve ahead.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Slanted+Door+Ferry+Building+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="special">
+      <div class="tags"><span class="tag idea">Historic</span></div>
+      <h3>Tadich Grill</h3>
+      <div class="where">240 California St · Financial District</div>
+      <p class="small">One of the city's oldest restaurants, serving classic seafood and cioppino. A good Friday dinner stop, but check holiday hours.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tadich+Grill+240+California+St+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="special rsv">
+      <div class="tags"><span class="tag idea">Old-school</span></div>
+      <h3>House of Prime Rib</h3>
+      <div class="where">1906 Van Ness Ave · Nob Hill / Polk Gulch</div>
+      <p class="small">Classic prime rib dinner tableside with sides. Fun for a celebratory meal, but you'll need a reservation, and it's an Uber away.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=House+of+Prime+Rib+1906+Van+Ness+Ave+San+Francisco">Map</a></div>
+    </article>
+    </div>
+  </div>
+
+  <div class="subsec">
+    <h3 class="subhead">Desserts &amp; sweet treats</h3>
+    <div class="grid cols-3">
+    <article class="card place" data-tags="u30 walkin">
+      <div class="tags"><span class="tag idea">Ice cream</span> <span class="tag walk">Walk-in only</span></div>
+      <h3>The Original Ghirardelli Chocolate &amp; Ice Cream Shop</h3>
+      <div class="where">$10–20 per person · 4.5★ (1.6K) · Ghirardelli Square, 14-minute walk west</div>
+      <p class="small"><strong>Why go:</strong> Located at Ghirardelli Square with a replica cable car seating area and massive sundaes topped with warm, daily-made hot fudge.</p>
+      <p class="small"><strong>Order:</strong> Ocean Beach Sea Salt Caramel Sundae, Treasure Island Warm Brownie Sundae, or the Mint Bliss Hot Fudge Sundae.</p>
+      <p class="small"><strong>Hours:</strong> Open until 11:00 p.m. Thu and midnight Fri–Sat.</p>
+      <p class="small"><strong>Tip:</strong> If the main parlor line is long, Ghirardelli Chocolate To Go at 801 Beach St sells the same sundaes faster.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ghirardelli+Chocolate+%26+Ice+Cream+Shop+Ghirardelli+Square+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="near u30">
+      <div class="tags"><span class="tag idea">Dessert</span></div>
+      <h3>The Baked Bear</h3>
+      <div class="where">$10–20 per person · 4.6★ (374) · 7-minute walk from the hotel</div>
+      <p class="small"><strong>Why go:</strong> Custom hot-pressed ice cream sandwiches made with scratch-baked cookies and brownies, only a 7-minute walk from your hotel.</p>
+      <p class="small"><strong>Order:</strong> Combo Sandwich (mix a brownie and a cookie, asked to be hot-pressed) or Brownie Ice Cream Sandwich.</p>
+      <p class="small"><strong>Hours:</strong> Open 12:30–8:00 p.m. on Jones St (the North Beach branch at 303 Columbus Ave stays open until midnight–2:00 a.m.).</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=The+Baked+Bear+Jones+St+Fisherman%27s+Wharf+San+Francisco">Directions</a></div>
+    </article>
+    <article class="card place" data-tags="near u30">
+      <div class="tags"><span class="tag idea">Ice cream</span></div>
+      <h3>Norman's Ice Cream &amp; Freezes</h3>
+      <div class="where">$10–15 per person · 4.8★ (601) · Inside the Cannery courtyard, 9-minute walk</div>
+      <p class="small"><strong>Why go:</strong> Tucked inside the historic Cannery courtyard, scooping local San Francisco Mitchell's Ice Cream at lower prices than the pier chains.</p>
+      <p class="small"><strong>Order:</strong> Homemade Hot Fudge Sundae with Caramel Praline or Grasshopper Pie ice cream.</p>
+      <p class="small"><strong>Hours:</strong> Open daily 1:00–9:00 p.m.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Norman%27s+Ice+Cream+%26+Freezes+The+Cannery+San+Francisco">Directions</a></div>
+    </article>
+    </div>
+  </div>
+
+  <div class="subsec">
+    <h3 class="subhead">Quick bites &amp; coffee</h3>
+    <p class="subnote">Good for a snack on the go or the ride home.</p>
+    <div class="grid cols-3">
+    <article class="card place" data-tags="">
+      <div class="tags"><span class="tag idea">Saturday</span></div>
+      <h3>Ferry Building Marketplace</h3>
+      <div class="where">1 Ferry Building · Embarcadero</div>
+      <p class="small">Food hall with oysters (Hog Island), coffee, bakeries, and a Saturday farmers market outdoors. A perfect last lunch before BART.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.ferrybuildingmarketplace.com/">Website</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ferry+Building+Marketplace+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="">
+      <div class="tags"><span class="tag idea">Bakery</span></div>
+      <h3>Liguria Bakery</h3>
+      <div class="where">1700 Stockton St · North Beach</div>
+      <p class="small">Focaccia, hot out of the oven, in plain, onion, or raisin. They sell out and close early, and it may be cash only, so bring bills.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Liguria+Bakery+1700+Stockton+St+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="">
+      <div class="tags"><span class="tag idea">Chinatown</span></div>
+      <h3>Good Mong Kok Bakery</h3>
+      <div class="where">1039 Stockton St · Chinatown</div>
+      <p class="small">Cheap takeaway dim sum: pork buns, shumai, and more. Eat on a bench or take it to Portsmouth Square.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Good+Mong+Kok+Bakery+1039+Stockton+St+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="">
+      <div class="tags"><span class="tag idea">Coffee</span></div>
+      <h3>Caffè Trieste</h3>
+      <div class="where">601 Vallejo St · North Beach</div>
+      <p class="small">Beloved old-school espresso café since the 1950s, with a Beat-era feel. Good for a hot chocolate break.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Caffe+Trieste+601+Vallejo+St+San+Francisco">Map</a></div>
+    </article>
+    </div>
+  </div>
+
+  <div class="subsec">
+    <h3 class="subhead">Quick comparison</h3>
+    <div class="card">
+      <div class="table-wrap">
+        <table class="rtable">
+          <thead><tr><th>Restaurant</th><th>Neighborhood</th><th>Best for</th><th>Price / person</th><th>Reservations?</th></tr></thead>
+          <tbody>
+          <tr><td><strong>Hollywood Cafe</strong></td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Big American breakfast + fresh fruit</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Yes</td></tr>
+          <tr><td><strong>Eight AM Brunch</strong> †</td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Crepes, waffles &amp; unlimited coffee refills</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Not listed</td></tr>
+          <tr><td><strong>Board and Drink</strong></td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Shareable pancake/French toast boards</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Walk-in only</td></tr>
+          <tr><td><strong>Darren's Café</strong></td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">American breakfast + Vietnamese pho</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Yes</td></tr>
+          <tr><td><strong>Mama's on Washington Square</strong> †</td><td data-label="Neighborhood">North Beach</td><td data-label="Best for">Historic brunch with house-baked breads</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Walk-in only</td></tr>
+          <tr><td><strong>Surisan</strong></td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Korean fried chicken, bulgogi &amp; brunch</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Recommended</td></tr>
+          <tr><td><strong>The Buena Vista</strong></td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Iconic Irish coffee &amp; casual comfort food</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Walk-in only</td></tr>
+          <tr><td><strong>Cioppino's</strong> †</td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Kid-friendly Italian seafood &amp; chowder</td><td data-label="Price / person">$20–$40</td><td data-label="Reservations">Not listed</td></tr>
+          <tr><td><strong>Sotto Mare</strong></td><td data-label="Neighborhood">North Beach</td><td data-label="Best for">Famous Dungeness crab cioppino</td><td data-label="Price / person">$30–$70</td><td data-label="Reservations">Recommended</td></tr>
+          <tr><td><strong>Original Joe's</strong></td><td data-label="Neighborhood">North Beach</td><td data-label="Best for">Classic steaks, pasta &amp; lively booths</td><td data-label="Price / person">$30–$80</td><td data-label="Reservations">Recommended</td></tr>
+          <tr><td><strong>Piccolo Forno</strong></td><td data-label="Neighborhood">North Beach</td><td data-label="Best for">Handmade pasta &amp; Roman pizza</td><td data-label="Price / person">$20–$30</td><td data-label="Reservations">Yes</td></tr>
+          <tr><td><strong>Ghirardelli Ice Cream</strong></td><td data-label="Neighborhood">Ghirardelli Square</td><td data-label="Best for">Warm hot fudge sundaes &amp; chocolates</td><td data-label="Price / person">$10–$20</td><td data-label="Reservations">Walk-in only</td></tr>
+          <tr><td><strong>The Baked Bear</strong> †</td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Hot-pressed ice cream sandwiches</td><td data-label="Price / person">$10–$20</td><td data-label="Reservations">Not listed</td></tr>
+          <tr><td><strong>Norman's Ice Cream</strong></td><td data-label="Neighborhood">Fisherman's Wharf</td><td data-label="Best for">Local Mitchell's ice cream &amp; sundaes</td><td data-label="Price / person">$10–$15</td><td data-label="Reservations">Not listed</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small" style="margin-top:8px">† Added from the listings above so every place appears here. "Not listed" means your notes didn't say, so call ahead or check the restaurant's website. Norman's price comes from its listing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= DO ======================= -->
+<section id="do">
+  <div class="sec-head">
+    <h2>Things to do</h2>
+    <p>Museums, waterfront sights, and views, with a lean toward things a 13-year-old will enjoy. Hours and prices change around the holidays, so check before you go.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter activities" data-filter-group="do">
+    <button class="chip" aria-pressed="true" data-f="all">All</button>
+    <button class="chip" aria-pressed="false" data-f="museum">Museums</button>
+    <button class="chip" aria-pressed="false" data-f="teen">Teen favorites</button>
+    <button class="chip" aria-pressed="false" data-f="outdoor">Outdoors &amp; views</button>
+    <button class="chip" aria-pressed="false" data-f="near">Near the hotel</button>
+    <button class="chip" aria-pressed="false" data-f="free">Free</button>
+  </div>
+  <div class="grid cols-3" id="do-grid">
+    <article class="card place is-locked" data-tags="museum teen">
+      <div class="tags"><span class="tag lock">Locked in</span><span class="tag idea">Museum</span></div>
+      <h3>SFMOMA</h3>
+      <div class="where">151 3rd St · SoMa / Yerba Buena</div>
+      <p class="small">One of the largest modern and contemporary art museums in the US, with big photography, painting, and sculpture collections. Plan 2–2.5 hours. Usually closed Wednesdays, so check New Year's Day hours. Next door: Yerba Buena Gardens, the Contemporary Jewish Museum, and the Museum of the African Diaspora.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.sfmoma.org/visit/">Hours &amp; tickets</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SFMOMA+151+3rd+St+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="museum teen">
+      <div class="tags"><span class="tag idea">Museum</span><span class="tag idea">Rain-proof</span></div>
+      <h3>Exploratorium</h3>
+      <div class="where">Pier 15 · Embarcadero</div>
+      <p class="small">Hands-on science museum with hundreds of interactive exhibits, so it's great for teens. It's typically closed Mondays. The F-line streetcar goes right to it.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.exploratorium.edu/visit">Hours &amp; tickets</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Exploratorium+Pier+15+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="museum teen free near">
+      <div class="tags"><span class="tag idea">Museum</span><span class="tag free">Free entry</span></div>
+      <h3>Musée Mécanique</h3>
+      <div class="where">Pier 45 · Fisherman's Wharf</div>
+      <p class="small">A huge collection of antique arcade machines, player pianos, and fortune tellers. Entry is free; the games cost quarters. Bring some change.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+M%C3%A9canique+Pier+45+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="museum teen">
+      <div class="tags"><span class="tag idea">Museum</span></div>
+      <h3>California Academy of Sciences</h3>
+      <div class="where">55 Music Concourse Dr · Golden Gate Park</div>
+      <p class="small">An aquarium, planetarium, rainforest dome, and natural history museum under one roof. It's on the far side of town (about 30–40 min by Uber), so make it a half-day.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.calacademy.org/">Website</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=California+Academy+of+Sciences+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="museum free">
+      <div class="tags"><span class="tag idea">Museum</span><span class="tag free">Free</span></div>
+      <h3>Cable Car Museum</h3>
+      <div class="where">1201 Mason St · Nob Hill</div>
+      <p class="small">See the giant winding wheels that pull the cable cars under the street. Free, quick, and surprisingly cool. Combine it with a cable car ride.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cable+Car+Museum+1201+Mason+St+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="museum teen near">
+      <div class="tags"><span class="tag idea">Museum</span></div>
+      <h3>USS Pampanito &amp; SS Jeremiah O'Brien</h3>
+      <div class="where">Pier 45 · Fisherman's Wharf</div>
+      <p class="small">Explore a WWII submarine and a Liberty ship. The cramped submarine interior is a hit with teens. Winter hours can be shorter, so check first.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=USS+Pampanito+Pier+45+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="museum">
+      <div class="tags"><span class="tag idea">Museum</span></div>
+      <h3>Walt Disney Family Museum</h3>
+      <div class="where">104 Montgomery St · Presidio</div>
+      <p class="small">The life and work of Walt Disney, with original animation art and artifacts. It's a nice pairing with the Golden Gate Bridge and Crissy Field.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.waltdisney.org/">Website</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Walt+Disney+Family+Museum+Presidio+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="teen outdoor free near">
+      <div class="tags"><span class="tag free">Free</span><span class="tag idea">Wildlife</span></div>
+      <h3>Pier 39 &amp; the sea lions</h3>
+      <div class="where">Pier 39 · Fisherman's Wharf</div>
+      <p class="small">California sea lions lounge on the K-Dock floats, usually visible from the west side of the pier. Shops, a carousel, and street performers fill the rest. It's about a 10-minute walk from the hotel.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.pier39.com/">Website</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pier+39+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="teen near museum">
+      <div class="tags"><span class="tag idea">Aquarium</span></div>
+      <h3>Aquarium of the Bay</h3>
+      <div class="where">Pier 39 · Fisherman's Wharf</div>
+      <p class="small">Walk through glass tunnels surrounded by sharks and rays native to the bay. A manageable 1–1.5 hours and a good rainy-day option.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.aquariumofthebay.org/">Website</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Aquarium+of+the+Bay+Pier+39+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="teen outdoor near">
+      <div class="tags"><span class="tag idea">Iconic</span></div>
+      <h3>Cable car + Lombard Street</h3>
+      <div class="where">Powell–Hyde line · Russian Hill</div>
+      <p class="small">Ride the Powell–Hyde cable car (about $8 per ride) up and over Russian Hill, then walk down the crooked block of Lombard Street. Lines are shortest at the Wharf end in the morning.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.sfmta.com/getting-around/muni/cable-cars">Cable car info</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lombard+Street+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="outdoor near free">
+      <div class="tags"><span class="tag idea">Waterfront</span></div>
+      <h3>Ghirardelli Square &amp; Aquatic Park</h3>
+      <div class="where">900 North Point St · Hyde Street Pier</div>
+      <p class="small">A historic chocolate factory turned shopping plaza, with Aquatic Park's beach and the Hyde Street Pier's historic ships next door. It's a pretty walk at sunset.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Aquatic+Park+Hyde+Street+Pier+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="outdoor free">
+      <div class="tags"><span class="tag idea">Views</span></div>
+      <h3>Coit Tower &amp; the Filbert Steps</h3>
+      <div class="where">1 Telegraph Hill Blvd · Telegraph Hill</div>
+      <p class="small">Climb the garden-lined Filbert Steps for city and bay views, and optionally ride the elevator to the top of the tower. A steep climb, so wear good shoes.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Coit+Tower+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="outdoor free">
+      <div class="tags"><span class="tag idea">Views</span></div>
+      <h3>Golden Gate Bridge &amp; Crissy Field</h3>
+      <div class="where">Presidio · Marina</div>
+      <p class="small">Walk the waterfront from the Palace of Fine Arts (free, great for photos) along Crissy Field to the bridge's south end. Clear winter days give the best views, so check the forecast.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Crissy+Field+San+Francisco">Map</a></div>
+    </article>
+    <article class="card place" data-tags="teen outdoor">
+      <div class="tags"><span class="tag warn">Sells out</span></div>
+      <h3>Alcatraz</h3>
+      <div class="where">Departs Pier 33 · Fisherman's Wharf</div>
+      <p class="small">The official ferry tours usually sell out weeks in advance. It's very unlikely you can get tickets for tomorrow, but check the official site for any last-minute releases. Otherwise, save it for the next trip.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.nps.gov/alca/">National Park Service (official ticket info)</a></div>
+    </article>
+    <article class="card place" data-tags="outdoor teen">
+      <div class="tags"><span class="tag idea">On the water</span></div>
+      <h3>Bay cruise</h3>
+      <div class="where">Departs near Pier 39 · Fisherman's Wharf</div>
+      <p class="small">An hour on the bay past Alcatraz and under the Golden Gate Bridge. Winter schedules are reduced and it's cold on deck, so bundle up and check departures.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.blueandgoldfleet.com/">Blue &amp; Gold Fleet</a></div>
+    </article>
+    <article class="card place" data-tags="free outdoor">
+      <div class="tags"><span class="tag free">Free</span><span class="tag idea">Walk</span></div>
+      <h3>North Beach &amp; Chinatown</h3>
+      <div class="where">Columbus Ave to Grant Ave</div>
+      <p class="small">City Lights bookstore, Washington Square, Italian cafés, then through the Dragon Gate at Grant &amp; Bush into Chinatown's markets and alleys. Allow 2 hours and eat as you go.</p>
+      <div class="foot"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=City+Lights+Booksellers+San+Francisco">Map</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= GETTING AROUND ======================= -->
+<section id="around">
+  <div class="sec-head">
+    <h2>Getting around San Francisco</h2>
+    <p>You don't need a car. The Wharf area is walkable, and the cable cars, streetcars, buses, and ride-hailing handle the rest.</p>
+  </div>
+  <div class="card">
+    <div class="table-wrap">
+      <table class="rtable">
+        <thead><tr><th>Mode</th><th>Best for</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Walking</strong></td><td data-label="Best for">Wharf, Pier 39, Ghirardelli, Aquatic Park, North Beach</td><td data-label="Notes">The waterfront is flat, but the hills nearby are steep. Wear comfortable shoes.</td></tr>
+          <tr><td><strong>Uber / Lyft</strong></td><td data-label="Best for">Door-to-door, bags, late night, SFMOMA</td><td data-label="Notes">Prices surge around events and midnight. Around the fireworks, streets near the waterfront close, so walk a few blocks inland to meet your driver.</td></tr>
+          <tr><td><strong>Waymo</strong></td><td data-label="Best for">Driverless rides within the city, such as hotel ↔ restaurant or SFMOMA</td><td data-label="Notes">Book in the Waymo app. It serves a set area of San Francisco, so open the app to check that it covers your hotel and destinations, and compare the fare with Uber/Lyft before you confirm. The same fireworks-night street closures apply, so choose a pickup point a few blocks inland. It won't help with the Livermore leg.</td></tr>
+          <tr><td><strong>Cable cars</strong></td><td data-label="Best for">Scenic rides, Lombard St, Nob Hill</td><td data-label="Notes">About $8 per ride. Powell–Hyde and Powell–Mason both end near the Wharf. The wait at Powell &amp; Market can be an hour or more, so board at the Wharf end.</td></tr>
+          <tr><td><strong>F-line historic streetcar</strong></td><td data-label="Best for">Wharf ↔ Embarcadero ↔ Ferry Building ↔ Market St</td><td data-label="Notes">Vintage streetcars along the waterfront. Slow but scenic and uses Muni fare. Runs on holiday schedules.</td></tr>
+          <tr><td><strong>Muni buses</strong></td><td data-label="Best for">Crosstown trips</td><td data-label="Notes">About $3 per ride with Clipper or MuniMobile. Holiday-schedule service on Jan 1.</td></tr>
+          <tr><td><strong>BART</strong></td><td data-label="Best for">To and from the East Bay</td><td data-label="Notes">Doesn't reach Fisherman's Wharf. Use it for Livermore ↔ San Francisco only.</td></tr>
+          <tr><td><strong>Ferries</strong></td><td data-label="Best for">Sausalito, Tiburon, Oakland</td><td data-label="Notes">Reduced winter schedules. Leaves from the Ferry Building or Pier 41. Check times.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="grid cols-2" style="margin-top:16px">
+    <div class="card">
+      <h3>Paying for transit</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li>A <strong>Clipper card</strong> (or Clipper in your phone wallet) works on BART, Muni, cable cars, and ferries.</li>
+        <li><strong>MuniMobile</strong> lets you buy Muni and cable car tickets on your phone.</li>
+        <li>Muni's <strong>1-day visitor passport</strong> pays for itself after two cable car rides.</li>
+        <li>Muni offers free or reduced fares for youth with a Youth Clipper card. Check <a target="_blank" rel="noopener" href="https://www.sfmta.com/">sfmta.com</a> for current rules.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Live status pages (check tomorrow)</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li><a target="_blank" rel="noopener" href="https://www.bart.gov/">BART</a> – service alerts and trip planner</li>
+        <li><a target="_blank" rel="noopener" href="https://www.sfmta.com/">SFMTA / Muni</a> – holiday schedules</li>
+        <li><a target="_blank" rel="noopener" href="https://www.sftravel.com/">SF Travel</a> – New Year's Eve info</li>
+        <li><a target="_blank" rel="noopener" href="https://www.pier39.com/">Pier 39</a> – NYE events and hours</li>
+        <li><a target="_blank" rel="noopener" href="https://www.sfmoma.org/visit/">SFMOMA</a> – hours and tickets</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TIPS ======================= -->
+<section id="tips">
+  <div class="sec-head"><h2>Useful tips</h2></div>
+  <div class="grid cols-3">
+    <div class="card">
+      <h3>🎆 Fireworks night</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li>Be at your spot by about 11:15 PM, since the best waterfront stretches fill up.</li>
+        <li>Streets near the Embarcadero close to cars. Plan to walk home.</li>
+        <li>Public restrooms are limited, so go before you leave the hotel.</li>
+        <li>Expect crowds, noise, and alcohol. Keep your group close.</li>
+        <li>Midnight is typically crowded and cell service is slow, so screenshot anything important beforehand.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🧒 With a 13-year-old</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li>Agree on a <strong>meeting point</strong> before the fireworks, such as a landmark near the hotel entrance.</li>
+        <li>Turn on location sharing and make sure their phone is charged.</li>
+        <li>Everyone should know the hotel name and address (copy it from the Overview).</li>
+        <li>If you get separated, find a uniformed officer or go to the nearest hotel or shop.</li>
+        <li>Fireworks are loud, so earplugs are a good idea for the whole group.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🔒 Safety &amp; money</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li>Keep phones and wallets in front pockets or a zipped bag, especially in crowds and on BART.</li>
+        <li>Be aware of your surroundings around Market St and BART stations late at night. Stay on busy, well-lit streets.</li>
+        <li>Emergencies: <strong>911</strong>. SFPD non-emergency: <a href="tel:4155530123">(415) 553-0123</a>.</li>
+        <li>Most places take cards, but small vendors or bakeries may be cash only.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🏨 At the hotel</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li>Check-in is typically mid-afternoon and check-out around 11 AM. Confirm at the desk.</li>
+        <li>Ask about bag storage if you arrive early or leave late.</li>
+        <li>Ask the front desk for the best nearby spot to see the fireworks and any holiday restaurant hours.</li>
+        <li>You won't need parking or a car anywhere on this trip.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🗓️ Holiday hours</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li>Jan 1 is a holiday. Some restaurants close or open late, and some attractions reduce hours.</li>
+        <li>The restaurant hours in the Eat section are regular hours from your notes (Eight AM Brunch is listed for Dec 31 and Jan 1). Call ahead to confirm.</li>
+        <li>Muni runs a holiday schedule. BART typically runs a Sunday-style schedule on New Year's Day.</li>
+        <li>Ferry Plaza Farmers Market runs on Saturdays. Confirm for the holiday weekend.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>📶 Offline backup</h3>
+      <ul class="small" style="display:grid;gap:6px">
+        <li>Download offline maps for San Francisco in your maps app.</li>
+        <li>Screenshot reservations, hotel confirmation, and any tickets.</li>
+        <li>Bring a power bank. Photos, maps, and rides drain batteries quickly.</li>
+        <li>Print this page (it has a print layout) as a paper backup.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CHECKLIST ======================= -->
+<section id="checklist">
+  <div class="sec-head">
+    <h2>Checklist &amp; notes</h2>
+    <p>Check things off as you go. This is saved on this device only.</p>
+  </div>
+  <div class="grid cols-2">
+    <div class="card">
+      <h3>Before you leave</h3>
+      <div class="progress" aria-hidden="true"><div id="prog"></div></div>
+      <p class="small muted" id="prog-text"></p>
+      <ul class="check-list" id="checklist-ul">
+        <li><label><input type="checkbox" data-k="abaca"><span>Confirm Abacá reservation: Dec 31, 6:45 PM, party of 3</span></label></li>
+        <li><label><input type="checkbox" data-k="sfmoma"><span>Check SFMOMA Jan 1 hours and buy timed tickets</span></label></li>
+        <li><label><input type="checkbox" data-k="weather"><span>Check the forecast and adjust layers</span></label></li>
+        <li><label><input type="checkbox" data-k="bart"><span>Check BART service alerts and pick a train</span></label></li>
+        <li><label><input type="checkbox" data-k="clipper"><span>Load Clipper cards or add Clipper to phone wallets</span></label></li>
+        <li><label><input type="checkbox" data-k="fw"><span>Pick a fireworks spot and a meeting point</span></label></li>
+        <li><label><input type="checkbox" data-k="share"><span>Turn on location sharing</span></label></li>
+        <li><label><input type="checkbox" data-k="offline"><span>Download offline maps and screenshot confirmations</span></label></li>
+        <li><label><input type="checkbox" data-k="home"><span>Lock up the house and set the thermostat; hold packages if needed</span></label></li>
+        <li><label><input type="checkbox" data-k="uber"><span>Request the Uber to Dublin/Pleasanton BART for 12:30 PM</span></label></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Packing</h3>
+      <ul class="check-list" id="packing-ul">
+        <li><label><input type="checkbox" data-k="p-layers"><span>Warm layers (sweaters, fleece) for midnight on the water</span></label></li>
+        <li><label><input type="checkbox" data-k="p-rain"><span>Hooded rain jacket (and a small umbrella)</span></label></li>
+        <li><label><input type="checkbox" data-k="p-hat"><span>Warm hat, gloves, scarf</span></label></li>
+        <li><label><input type="checkbox" data-k="p-shoes"><span>Comfortable, water-resistant walking shoes</span></label></li>
+        <li><label><input type="checkbox" data-k="p-bag"><span>Small daypack or crossbody bag</span></label></li>
+        <li><label><input type="checkbox" data-k="p-charge"><span>Phone chargers + power bank</span></label></li>
+        <li><label><input type="checkbox" data-k="p-id"><span>IDs, cards, and a little cash (for bakeries and arcade quarters)</span></label></li>
+        <li><label><input type="checkbox" data-k="p-meds"><span>Medications and toiletries</span></label></li>
+        <li><label><input type="checkbox" data-k="p-bottle"><span>Reusable water bottle and snacks</span></label></li>
+        <li><label><input type="checkbox" data-k="p-sun"><span>Sunglasses (winter sun glare on the water)</span></label></li>
+        <li><label><input type="checkbox" data-k="p-plugs"><span>Earplugs for fireworks</span></label></li>
+      </ul>
+    </div>
+  </div>
+  <div class="card notes" style="margin-top:16px">
+    <h3>Trip notes (saved on this device)</h3>
+    <div class="grid cols-3">
+      <div><label for="n-hotel">Hotel confirmation #</label><input id="n-hotel" data-n="hotel" autocomplete="off"></div>
+      <div><label for="n-abaca">Abacá confirmation / phone</label><input id="n-abaca" data-n="abaca" autocomplete="off"></div>
+      <div><label for="n-sfmoma">SFMOMA ticket / time</label><input id="n-sfmoma" data-n="sfmoma" autocomplete="off"></div>
+    </div>
+    <label for="n-misc">Other notes</label>
+    <textarea id="n-misc" data-n="misc" rows="3"></textarea>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Good to know:</strong> hours, prices, and travel times on this page come from general knowledge and typical schedules, not live checks. Holiday hours for Dec 31 and Jan 1 often differ, so confirm the important ones (Abacá, SFMOMA, BART) before you go. The weather forecast above loads live in your browser.</p>
+    <p>Have a wonderful trip and a happy New Year! 🥂</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage unavailable */ } }
+  };
+
+  /* ---------- Hero sky: stars + fireworks ---------- */
+  (function sky() {
+    const el = $('#sky'); if (!el) return;
+    for (let i = 0; i < 45; i++) {
+      const s = document.createElement('span'); s.className = 'star';
+      s.style.left = (Math.random() * 100) + '%';
+      s.style.top = (Math.random() * 60) + '%';
+      s.style.opacity = (0.3 + Math.random() * 0.7).toFixed(2);
+      el.appendChild(s);
+    }
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const colors = ['#ffd166', '#ef476f', '#06d6a0', '#4cc9f0', '#f78c6b', '#c77dff'];
+    [[16, 30], [48, 18], [78, 34], [34, 52], [90, 16]].forEach(([x, y], i) => {
+      const b = document.createElement('div'); b.className = 'burst';
+      b.style.left = x + '%'; b.style.top = y + '%';
+      for (let k = 0; k < 18; k++) {
+        const d = document.createElement('i');
+        d.style.setProperty('--a', (k * 20) + 'deg');
+        d.style.setProperty('--r', (44 + (k % 2) * 16) + 'px');
+        d.style.setProperty('--c', colors[(i + k) % colors.length]);
+        d.style.setProperty('--d', (i * 0.85) + 's');
+        b.appendChild(d);
+      }
+      el.appendChild(b);
+    });
+  })();
+
+  /* ---------- Copy buttons ---------- */
+  $$('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy, label = btn.textContent;
+      let ok = false;
+      try { await navigator.clipboard.writeText(text); ok = true; }
+      catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+        ta.remove();
+      }
+      btn.textContent = ok ? 'Copied ✓' : 'Copy failed';
+      setTimeout(() => { btn.textContent = label; }, 1600);
+    });
+  });
+
+  /* ---------- Filters ---------- */
+  $$('.filters').forEach(group => {
+    const scope = $('#' + group.dataset.filterGroup);
+    if (!scope) return;
+    group.addEventListener('click', e => {
+      const chip = e.target.closest('.chip'); if (!chip) return;
+      $$('.chip', group).forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+      const f = chip.dataset.f;
+      $$('.place', scope).forEach(card => {
+        const tags = (card.dataset.tags || '').split(/\s+/);
+        card.hidden = !(f === 'all' || card.dataset.pin || tags.includes(f));
+      });
+      $$('.subsec', scope).forEach(ss => { ss.hidden = $$('.place', ss).length > 0 && $$('.place:not([hidden])', ss).length === 0; });
+    });
+  });
+
+  /* ---------- Checklist + notes (localStorage) ---------- */
+  (function checklist() {
+    const KEY = 'sf-trip-checks-v1';
+    let state = {};
+    try { state = JSON.parse(store.get(KEY) || '{}') || {}; } catch (e) { state = {}; }
+    const boxes = $$('#checklist-ul input[type=checkbox], #packing-ul input[type=checkbox]');
+    const before = $$('#checklist-ul input[type=checkbox]');
+    const prog = $('#prog'), progText = $('#prog-text');
+    function paint() {
+      const done = before.filter(b => b.checked).length;
+      prog.style.width = (done / before.length * 100) + '%';
+      progText.textContent = done + ' of ' + before.length + ' done';
+    }
+    boxes.forEach(b => {
+      b.checked = !!state[b.dataset.k];
+      b.addEventListener('change', () => { state[b.dataset.k] = b.checked; store.set(KEY, JSON.stringify(state)); paint(); });
+    });
+    paint();
+    $$('[data-n]').forEach(inp => {
+      const k = 'sf-trip-note-' + inp.dataset.n;
+      const v = store.get(k); if (v) inp.value = v;
+      inp.addEventListener('input', () => store.set(k, inp.value));
+    });
+  })();
+
+  /* ---------- Status card: what's next on the itinerary ---------- */
+  (function status() {
+    const items = $$('.tl-item[data-time]').map(el => ({
+      el, t: new Date(el.dataset.time).getTime(),
+      title: $('h4', el).textContent.trim(), time: $('.tl-time', el).textContent.trim()
+    })).sort((a, b) => a.t - b.t);
+    const midnight = new Date('2027-01-01T00:00:00-08:00').getTime();
+    const kicker = $('#st-kicker'), main = $('#st-main'), sub = $('#st-sub'), fw = $('#st-fw');
+    function dur(ms) {
+      const s = Math.max(0, Math.floor(ms / 1000));
+      const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+      if (d) return d + 'd ' + h + 'h ' + m + 'm';
+      if (h) return h + 'h ' + m + 'm';
+      return m + 'm ' + sec + 's';
+    }
+    function tick() {
+      const now = Date.now();
+      const next = items.find(i => i.t > now);
+      const cur = items.slice().reverse().find(i => i.t <= now && now - i.t < 5 * 3600e3);
+      items.forEach(i => i.el.classList.remove('is-next', 'is-now'));
+      if (!next) {
+        kicker.textContent = 'Trip status';
+        main.textContent = 'Trip complete: welcome home! 🏠';
+        sub.textContent = 'Hope it was a great New Year.';
+        fw.hidden = true; return;
+      }
+      next.el.classList.add('is-next');
+      if (cur) cur.el.classList.add('is-now');
+      if (!cur && now < items[0].t) {
+        kicker.textContent = 'Countdown to departure';
+        main.textContent = 'Leaving in ' + dur(next.t - now);
+        sub.textContent = 'First up: ' + next.title + ' (' + next.time + ')';
+      } else {
+        kicker.textContent = cur ? 'Now → up next' : 'Up next';
+        main.textContent = next.title + ' · ' + next.time;
+        sub.textContent = (cur ? 'Current: ' + cur.title + '. ' : '') + 'In ' + dur(next.t - now);
+      }
+      if (now < midnight) { fw.hidden = false; fw.textContent = '🎆 Fireworks in ' + dur(midnight - now); }
+      else fw.hidden = true;
+    }
+    tick(); setInterval(tick, 1000);
+  })();
+
+  /* ---------- Section highlighting in the nav ---------- */
+  (function spy() {
+    const links = $$('.nav a');
+    const list = $('.nav ul');
+    const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          links.forEach(a => a.classList.remove('active'));
+          const a = map.get(en.target.id);
+          if (a) {
+            a.classList.add('active');
+            // Scroll only the nav strip sideways. Never use scrollIntoView here: with the
+            // root scroll-padding it nudges the whole page and fights the user's scrolling.
+            const ar = a.getBoundingClientRect(), lr = list.getBoundingClientRect();
+            list.scrollBy({ left: ar.left - lr.left - (lr.width - ar.width) / 2, behavior: 'smooth' });
+          }
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    map.forEach((_, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+  })();
+
+  /* ---------- Live weather (Open-Meteo, runs in your browser) ---------- */
+  (function weather() {
+    const box = $('#wx-live'), rainBox = $('#wx-rain');
+    const URL_ = 'https://api.open-meteo.com/v1/forecast?latitude=37.808&longitude=-122.417'
+      + '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max,sunset'
+      + '&hourly=temperature_2m,apparent_temperature,precipitation_probability,wind_speed_10m'
+      + '&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FLos_Angeles'
+      + '&start_date=2026-12-31&end_date=2027-01-02';
+    const WMO = (c) => {
+      if (c === 0) return ['☀️', 'Clear'];
+      if (c === 1) return ['🌤️', 'Mostly clear'];
+      if (c === 2) return ['⛅', 'Partly cloudy'];
+      if (c === 3) return ['☁️', 'Overcast'];
+      if (c === 45 || c === 48) return ['🌫️', 'Fog'];
+      if (c >= 51 && c <= 57) return ['🌦️', 'Drizzle'];
+      if (c >= 61 && c <= 67) return ['🌧️', 'Rain'];
+      if (c >= 71 && c <= 77) return ['🌨️', 'Snow'];
+      if (c >= 80 && c <= 82) return ['🌦️', 'Rain showers'];
+      if (c === 85 || c === 86) return ['🌨️', 'Snow showers'];
+      if (c >= 95) return ['⛈️', 'Thunderstorms'];
+      return ['🌡️', 'Mixed'];
+    };
+    const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const r = n => Math.round(n);
+    const dayLabel = iso => {
+      const [y, m, d] = iso.split('-').map(Number);
+      return new Date(Date.UTC(y, m - 1, d, 12)).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    };
+    const clock = s => { // "2026-12-31T17:02" -> "5:02 PM"
+      const [hh, mm] = s.split('T')[1].split(':').map(Number);
+      return ((hh + 11) % 12 + 1) + ':' + String(mm).padStart(2, '0') + (hh >= 12 ? ' PM' : ' AM');
+    };
+    const hourLabel = hh => ((hh + 11) % 12 + 1) + (hh >= 12 && hh < 24 ? ' PM' : ' AM');
+
+    function render(data) {
+      const dly = data && data.daily, hr = data && data.hourly;
+      if (!dly || !dly.time || !dly.time.length) throw new Error('no daily data');
+      box.textContent = '';
+      const days = h('div', 'wx-days');
+      const rainy = [];
+      dly.time.forEach((t, i) => {
+        const [ico, desc] = WMO(dly.weather_code[i]);
+        const card = h('div', 'card wx-day');
+        card.append(h('div', 'd', dayLabel(t)), h('div', 'ico', ico));
+        const temp = h('div', 't', r(dly.temperature_2m_max[i]) + '°');
+        temp.append(h('small', null, ' / ' + r(dly.temperature_2m_min[i]) + '°'));
+        card.append(temp, h('div', 'desc', desc));
+        const meta = h('div', 'meta');
+        const p = dly.precipitation_probability_max[i];
+        meta.append(h('span', null, '💧 ' + (p == null ? '–' : p + '%')),
+                    h('span', null, '💨 gusts ' + r(dly.wind_gusts_10m_max[i]) + ' mph'),
+                    h('span', null, '🌇 ' + clock(dly.sunset[i])));
+        card.append(meta);
+        days.append(card);
+        if (p != null && p >= 40) rainy.push(dayLabel(t).split(',')[0] + ' (' + p + '%)');
+      });
+      box.append(days);
+
+      // NYE evening strip
+      if (hr && hr.time) {
+        const want = ['2026-12-31T20:00', '2026-12-31T21:00', '2026-12-31T22:00', '2026-12-31T23:00', '2027-01-01T00:00', '2027-01-01T01:00'];
+        const idx = want.map(w => hr.time.indexOf(w));
+        if (idx.every(i => i >= 0)) {
+          const night = h('div', 'card wx-night'); night.style.marginTop = '14px';
+          const mi = idx[4];
+          night.append(h('h3', null, '🎆 New Year\'s Eve night at the waterfront'));
+          night.append(h('p', null, 'At midnight: ' + r(hr.temperature_2m[mi]) + '°F, feels like ' + r(hr.apparent_temperature[mi])
+            + '°F, wind ' + r(hr.wind_speed_10m[mi]) + ' mph, rain chance ' + (hr.precipitation_probability[mi] == null ? '–' : hr.precipitation_probability[mi] + '%') + '.'));
+          const row = h('div', 'wx-hours');
+          idx.forEach((i, k) => {
+            const cell = h('div', k === 4 ? 'mid' : null);
+            const hh = Number(hr.time[i].split('T')[1].slice(0, 2));
+            cell.append(h('span', null, k === 4 ? 'Midnight' : hourLabel(hh)), h('b', null, r(hr.temperature_2m[i]) + '°'),
+                        h('span', null, '💧' + (hr.precipitation_probability[i] == null ? '–' : hr.precipitation_probability[i] + '%')));
+            row.append(cell);
+          });
+          night.append(row);
+          box.append(night);
+        }
+      }
+      box.append(h('p', 'small muted', 'Forecast from Open-Meteo for Fisherman\'s Wharf. Check the official NWS link below for the latest.'));
+      box.lastChild.style.marginTop = '8px';
+
+      if (rainy.length) {
+        rainBox.hidden = false;
+        rainBox.textContent = '';
+        rainBox.append(h('strong', null, 'Rain in the forecast: '), document.createTextNode(rainy.join(', ') + '. Pack the hooded rain jacket and consider the indoor options in the Do section.'));
+      }
+    }
+
+    function fail() {
+      box.textContent = '';
+      const c = h('div', 'card');
+      c.append(h('p', null, 'Couldn\'t load the live forecast (you may be offline). Use the official NWS link below, and see the typical conditions for this time of year.'));
+      box.append(c);
+    }
+
+    const ctrl = ('AbortController' in window) ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 10000) : null;
+    fetch(URL_, ctrl ? { signal: ctrl.signal } : undefined)
+      .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+      .then(render)
+      .catch(fail)
+      .finally(() => { if (timer) clearTimeout(timer); });
+  })();
+})();
+</script>
+</body>
+</html>
